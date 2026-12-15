@@ -30,6 +30,7 @@ Em um projeto pessoal, configurei um agente com **MCP** para consultar fontes no
 - **Testes e documentação** · Vitest, Jest, React Testing Library, Enzyme, Supertest, Swagger e Mermaid.
 - **Nuvem e entrega** · AWS (S3, Lambda, EventBridge, MediaConvert, CloudFront e IAM), Vercel, Docker e Docker Compose.
 - **Fluxo de desenvolvimento** · Git, GitHub, GitHub Actions, npm, Vite, Webpack, Babel, Gulp, BrowserSync, ESLint e Prettier.
+- **Observabilidade** · Sentry, OpenTelemetry e Grafana para acompanhar erros e logs no novo site do Cifra Club em Next.js.
 - **Análise de produto** · Google Analytics 4, Looker Studio, instrumentação de eventos e testes A/B.
 
 <details>
