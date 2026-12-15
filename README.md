@@ -7,7 +7,7 @@ Trabalho como desenvolvedor front-end na Studio Sol, com React, Next.js e TypeSc
 ### 🎓 Formação
 
 - **Sistemas de Informação** · Universidade Federal da Bahia (UFBA) · Cursando desde 2025
-- **Bacharelado Interdisciplinar em Ciência e Tecnologia** · Universidade Federal da Bahia (UFBA) · Concluído em 2024
+- **Interdisciplinar em Ciência e Tecnologia** · Universidade Federal da Bahia (UFBA) · Concluído em 2024
 
 ### 💼 Experiência profissional
 
@@ -25,4 +25,4 @@ Trabalho como desenvolvedor front-end na Studio Sol, com React, Next.js e TypeSc
 
 ### 🚀 Sobre mim
 
-Sou de Camaçari, na Bahia. Busco oportunidades full stack em que eu possa contribuir tanto com a experiência de quem usa o produto quanto com as APIs e os serviços que sustentam essas interfaces.
+Sou da Bahia e busco oportunidades full stack em que eu possa contribuir tanto com a experiência de quem usa o produto quanto com as APIs e os serviços que sustentam essas interfaces.
