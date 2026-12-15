@@ -4,6 +4,12 @@ Trabalho como desenvolvedor front-end na Studio Sol, com React, Next.js e TypeSc
 
 [LinkedIn](https://www.linkedin.com/in/vilsonsampaio/) · [E-mail](mailto:vilson.sampaio04@gmail.com)
 
+### 🤖 Desenvolvimento com agentes de IA
+
+Uso **Claude Code** e **Codex** no trabalho com repositórios. Especifico o contexto e os critérios de aceite, uso os agentes para explorar o código, comparar abordagens, implementar, refatorar e documentar, e reviso os diffs antes de incorporar as mudanças.
+
+Em um projeto pessoal, configurei um agente com **MCP** para consultar fontes no Google Drive e no Google Docs e atualizar registros no Notion. Defini instruções reutilizáveis, regras de validação e etapas que exigem revisão humana.
+
 ### 🎓 Formação
 
 - **Sistemas de Informação** · Universidade Federal da Bahia (UFBA) · Cursando desde 2025
@@ -16,12 +22,25 @@ Trabalho como desenvolvedor front-end na Studio Sol, com React, Next.js e TypeSc
 
 ### 💻 Tecnologias e ferramentas
 
-- **Linguagens** · JavaScript e TypeScript
-- **Front-end** · React e Next.js
-- **Back-end e APIs** · Node.js, Express, APIs REST, GraphQL e Apollo Client
-- **Banco de dados e ORM** · PostgreSQL e Prisma
-- **Testes** · Vitest, Jest e React Testing Library
-- **Nuvem** · AWS (S3, Lambda, EventBridge e MediaConvert)
+- **Front-end** · TypeScript, JavaScript, HTML, CSS, React, Next.js (App Router), Svelte e SvelteKit. Estado com React Context e Redux. Manutenção de interfaces legadas com jQuery e JavaScript puro.
+- **Estilos e componentes** · Sass/SCSS, CSS Modules, Tailwind CSS, Stitches, Chakra UI, Design System e Storybook.
+- **Formulários e integrações** · React Hook Form, Zod, Formik, Yup, Stripe (Apple Pay e Google Pay), Pix, reCAPTCHA e Leaflet.
+- **Back-end e APIs** · Node.js, Express, REST, GraphQL com Apollo Client e WebSocket. Go e templ na renderização de páginas. PHP e WordPress em projetos freelance e manutenção de interfaces legadas.
+- **Dados e autenticação** · SQL, PostgreSQL, Prisma, Auth.js (NextAuth.js), JWT, bcrypt e controle de acesso por papéis.
+- **Testes e documentação** · Vitest, Jest, React Testing Library, Enzyme, Supertest, Swagger e Mermaid.
+- **Nuvem e entrega** · AWS (S3, Lambda, EventBridge, MediaConvert, CloudFront e IAM), Vercel, Docker e Docker Compose.
+- **Fluxo de desenvolvimento** · Git, GitHub, GitHub Actions, npm, Vite, Webpack, Babel, Gulp, BrowserSync, ESLint e Prettier.
+- **Análise de produto** · Google Analytics 4, Looker Studio, instrumentação de eventos e testes A/B.
+
+<details>
+<summary>Outras tecnologias em projetos pessoais, cursos e trabalhos acadêmicos</summary>
+
+- **Interfaces web e mobile** · React Native com Expo, React Router, Styled Components, Material UI, Bootstrap e shadcn/ui com Radix UI.
+- **APIs e bancos de dados** · NestJS, MongoDB com Mongoose, SQLite com Knex ou TypeORM e MySQL.
+- **Automação e visualização** · Puppeteer, Browserless, Chart.js, Mocha e Chai.
+- **Trabalhos acadêmicos** · Java com Maven e JUnit, Python, C#, C e C++.
+
+</details>
 
 ### 🚀 Sobre mim
 
