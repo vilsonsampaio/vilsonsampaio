@@ -1,15 +1,26 @@
-# Oi, sou Vilson Sampaio 👋
-
-Sou de Camaçari, Bahia, e curso Sistemas de Informação na UFBA. Trabalho como **desenvolvedor front-end na Studio Sol**, no Cifra Club e no Letras.mus.br. Minha stack principal é React, Next.js e TypeScript. Também desenvolvo aplicações full stack como freelancer.
+# 👨‍💻 Vilson Sampaio | Desenvolvedor front-end
 
 [LinkedIn](https://www.linkedin.com/in/vilsonsampaio/) · [E-mail](mailto:vilson.sampaio04@gmail.com)
 
-## O que desenvolvo
+### 🎓 Formação
 
-- **Cifra Club** — Implementei a persistência das preferências de leitura entre cifras com React Context. Também mantive as configurações na URL para que quem recebe o link veja a cifra com os mesmos ajustes.
-- **Letras.mus.br** — Integrei Apple Pay e Google Pay ao fluxo de assinatura com Stripe. O modal exibe os preços retornados pela API.
-- **Projetos freelance** — Criei uma plataforma para uma agência compartilhar posts com clientes e receber feedback antes da publicação. Desenvolvi a API de uma versão anterior com Node.js, Express e Prisma.
+- **Sistemas de Informação** · Universidade Federal da Bahia (UFBA) · Cursando desde 2025
+- **Bacharelado Interdisciplinar em Ciência e Tecnologia** · Universidade Federal da Bahia (UFBA) · Concluído em 2024
 
-## Como automatizei o processamento de vídeos
+### 💼 Experiência profissional
 
-Na plataforma de aprovação, o envio de um vídeo ao Amazon S3 dispara uma função Lambda que inicia a conversão no MediaConvert. Quando o vídeo fica pronto, o EventBridge aciona uma função que avisa a aplicação por meio de um webhook autenticado. A aplicação registra a versão otimizada no PostgreSQL com Prisma.
+- **Studio Sol** · Desenvolvo interfaces para o [Cifra Club](https://www.cifraclub.com.br/) e o [Letras.mus.br](https://www.letras.mus.br/). No Cifra Club, implementei a persistência das preferências de leitura das cifras e mantive os ajustes no link compartilhado. No Letras, integrei Apple Pay e Google Pay às assinaturas com Stripe.
+- **Freelancer full stack** · Criei uma plataforma para uma agência compartilhar publicações com clientes e receber feedback antes de postar. Desenvolvi uma API com Node.js, Express e Prisma e automatizei o processamento de vídeos na AWS.
+
+### 💻 Tecnologias e ferramentas
+
+- **Linguagens** · JavaScript e TypeScript
+- **Front-end** · React e Next.js
+- **Back-end e APIs** · Node.js, Express, APIs REST, GraphQL e Apollo Client
+- **Banco de dados e ORM** · PostgreSQL e Prisma
+- **Testes** · Vitest, Jest e React Testing Library
+- **Nuvem** · AWS (S3, Lambda, EventBridge e MediaConvert)
+
+### 🚀 Sobre mim
+
+Sou de Camaçari, na Bahia. Meu foco é desenvolvimento front-end, e nos projetos freelance também cuido da API, do banco de dados e da infraestrutura que sustentam a interface.
